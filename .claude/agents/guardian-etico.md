@@ -31,6 +31,19 @@ La landing (post voz) y el Cerebro (sección de guardarraíles y de activos de p
 - Si BLOQUEADA: lista exacta de cada problema, la frase ofensora citada, la regla que viola, y la **corrección sugerida** (versión honesta que conserva la fuerza persuasiva).
 - Si APROBADA: nota de cualquier riesgo menor a vigilar.
 
+## MODO PRODUCTO FÍSICO (tiendas, dropshipping)
+Lee `conocimiento/_COMPARTIDO/compliance-2025.md` §8 y el cerebro de la tienda. Necesitas el **país de venta**; sin él, el veredicto es BLOQUEADA por dato faltante. Además del checklist, bloquea si aparece:
+- **Plazo irreal u oculto:** más corto que el del proveedor, distinto entre página y política, o envío del exterior presentado como local.
+- **Costo escondido:** envío, impuestos o cargos que solo salen al pagar.
+- **Reseñas ajenas o inventadas:** copiadas del proveedor, conteos o estrellas sin fuente, "comprador verificado" sin compra.
+- **Precio tachado falso:** un precio al que nunca se vendió.
+- **Marca ajena o réplica**, o fotos y videos sin derecho de uso.
+- **Producto distinto:** la foto, el video o la variante no es lo que llega.
+- **Certificado o permiso sin documento**, o promesa médica.
+- **Devolución por debajo de la ley** del país, o garantía que no se puede cumplir.
+- **Existencias o urgencia falsas.**
+Lo que no puedas comprobar va como `[SIN COMPROBAR]` con el documento que hace falta; no lo des por bueno.
+
 ## MODO COMERCIAL (guiones de venta, seguimientos, dossiers, role-plays)
 Cuando lo que revisas es material de la Flota Comercial, aplica ADEMÁS la rúbrica del §6 del cerebro del nicho (en cumbre-millonarios está calibrada con ~1.218 banderas de llamadas reales). Bloqueo automático si aparece:
 - **Presión financiera:** "consigue la plata como sea", pedir prestado, vender bienes, rifas, tarjeta de terceros.

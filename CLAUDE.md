@@ -3,7 +3,7 @@
 Proyecto PERSONAL de Alejo, separado de la empresa. Aquí se construyen y prueban productos propios (el primero: "Decide Tú").
 
 ## Cuentas (únicas permitidas)
-- **GitHub:** `Alejoobregon27/alejo-cloud` (privado). Un hook `pre-push` bloquea cualquier otro remoto.
+- **GitHub:** cuentas `Alejoobregon27` y `alejo900327-code`. Un hook `pre-push` bloquea cualquier otro remoto. El repo de `alejo900327-code` es público: no guardar ahí datos de la tienda, proveedores, costos reales, pedidos ni clientes.
 - **Cloudflare:** cuenta personal `alejo900327@gmail.com`, ID `ff989b53c26e6dbfa506425033548f68`. Fijada en `.claude/settings.json` (`CLOUDFLARE_ACCOUNT_ID`) y en cada `wrangler.toml` (usar `plantillas/wrangler.toml`). Wrangler usa un login propio (`XDG_CONFIG_HOME=~/.config/alejo-cloud`, lo fija `scripts/_cuenta.sh`) con alejo900327@gmail.com; nunca el login de la empresa. La cuenta `28a0caea…` quedó en desuso (2026-10-20).
 - **Meta:** solo el Business Manager y la cuenta publicitaria personales.
 

@@ -56,6 +56,14 @@ No se construye nada de cero. Solo 5 pasos, en orden:
 
 > Producir (SOP) y lanzar (OS) son dos capas: el SOP hace las páginas, el OS las distribuye sin dinero y valida con señal real. Ambas leen el MISMO cerebro — por eso replicar una marca = cambiar el cerebro.
 
+## Si vendes un producto FÍSICO (Shopify)
+1. Copia `cerebros/_PLANTILLA-TIENDA.md` **fuera del repo** (es público) y llénala.
+2. `evaluar-producto-fisico` → PROBAR, NEGOCIAR o DESCARTAR, con el costo máximo por compra.
+3. `arquitecto-oferta` → `redactor-pdp` → anuncios (`generador-angulos`, `fb-ad-copy`, `ugc-brief`).
+4. `guardian-etico` en modo producto físico.
+5. `revision-antes-de-pautar` → LISTO o NO LISTO, con compra de prueba.
+6. Escala con `playbook-escalamiento.md` §1.b y registra con `registrador-ganadores`.
+
 ## Estado actual y próximo paso
 - ✅ Sistema completo y probado (crianza).
 - ✅ Cumbre: estructura, investigación inicial, matriz y medición listas.

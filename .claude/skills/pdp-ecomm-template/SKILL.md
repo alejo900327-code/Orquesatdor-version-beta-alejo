@@ -10,6 +10,13 @@ user-invocable: true
 ## Purpose
 Generate high-converting product detail page copy using RMBC methodology. The skill extracts structural patterns from proven top-performing PDPs (Primal Queen, Happy Mammoth, etc.) and applies that architecture to a new product. The PDP is often the highest-revenue page in a DTC funnel — every word is high-leverage.
 
+> **Adaptación Alejo Cloud (2026-12-28), manda sobre el resto de esta skill:**
+> - Para escribir la página completa usa el agente `redactor-pdp`; esta skill aporta la estructura.
+> - **Prueba solo real.** Estrellas, número de reseñas, testimonios, estudios y porcentajes salen de una fuente comprobable de ESTA tienda. Si no existe, elimina el bloque y usa demostración, ficha técnica y garantía. Nunca lo rellenes con un ejemplo.
+> - Las compuertas de calidad que piden cifras o dos tipos de prueba se cumplen con especificaciones y demostraciones reales, o se dejan como `[FALTA PRUEBA]`. No obligan a inventar.
+> - El "Retail Value" y el precio de comparación deben ser precios reales a los que se vendió.
+> - Producto físico: aplica la sección "Si es un producto físico (Shopify)" de `redactor-pdp`.
+
 ## Inputs
 
 | Input | Required | Description |
@@ -19,6 +26,9 @@ Generate high-converting product detail page copy using RMBC methodology. The sk
 | `key_ingredients_features` | Yes | Top ingredients or features with proof points (clinical data, patents, percentages) |
 | `price_point` | Yes | Retail price + any bundle/subscription pricing |
 | `target_audience` | Yes | ICP description — demographics, psychographics, core pain |
+| `shipping_returns` | Physical products: yes | Real delivery time and cost by zone, payment methods, return window and who pays return shipping |
+| `variants` | Physical products: yes | Variant names, sizes, photos, stock |
+| `real_proof` | No | Verifiable reviews from this store, certificates, own demos. If absent, omit the social proof section |
 | `reference_page_url` | No | URL of a high-performing PDP to extract structure from |
 | `traffic_source` | No | `meta` \| `native` \| `organic` \| `email`. Default: `meta`. Adjusts tone/length |
 
@@ -36,7 +46,7 @@ Adjust copy length and tone based on traffic source:
 - **Email:** Shortest. Relationship-aware. Lead with offer or new proof.
 
 ### Step 3: Extract Reference Structure
-If `reference_page_url` is provided, analyze the page structure and extract the section-by-section template (headings, proof placement, CTA cadence, mobile layout). If not provided, use the default 9-section PDP architecture below.
+If `reference_page_url` is provided, analyze the page structure and extract the section-by-section template (headings, proof placement, CTA cadence, mobile layout). If not provided, use the default PDP architecture below.
 
 ### Step 4: Generate PDP Copy
 Write each section following the output structure. Apply mobile-first hierarchy: short paragraphs, scannable subheads, visual break points noted in brackets.
@@ -73,9 +83,9 @@ Score the draft against RMBC quality dimensions (result specificity, mechanism n
 **[Ingredient/Feature 3]:** [Proof point]
 [Up to 5. Each must have a specific proof point, not a vague claim.]
 
-### 5. Social Proof Section
-**Star rating:** [X.X / 5]
-**Review count:** [N+ reviews]
+### 5. Social Proof Section (only with `real_proof`; otherwise omit the whole section)
+**Star rating:** [actual rating shown by the store's review app]
+**Review count:** [actual count]
 **Featured testimonial 1:** "[Quote]" — [Name, credential/context]
 **Featured testimonial 2:** "[Quote]" — [Name, credential/context]
 **Placement note:** [Where to position reviews relative to CTA]
@@ -96,7 +106,13 @@ Score the draft against RMBC quality dimensions (result specificity, mechanism n
 **Guarantee:** [Risk reversal — days, terms, tone]
 **Guarantee framing:** [How to present the guarantee as confidence, not desperation]
 
-### 9. FAQ
+### 9. Shipping, Payment and Returns (physical products)
+**Delivery:** [processing + transit days by zone — must match the shipping policy]
+**Payment:** [methods; cash on delivery if offered]
+**Returns:** [window, condition, who pays return shipping, refund time]
+**What's in the box / specs:** [documented facts only]
+
+### 10. FAQ
 1. **[Objection as question]** — [Direct answer that resolves and redirects to benefit]
 2. **[Objection as question]** — [Answer]
 3. **[Objection as question]** — [Answer]
@@ -110,6 +126,8 @@ Score the draft against RMBC quality dimensions (result specificity, mechanism n
 
 ## Quality Criteria
 - Mobile-first: no paragraph longer than 3 lines on mobile (roughly 40 words max)
+- Every rating, review, testimonial and comparison price is real and traceable — otherwise removed
+- Physical products: delivery time, cost and returns appear near the CTA and match the store policies
 - Every ingredient/feature claim backed by a specific proof point (number, study, patent)
 - Value-comparison pricing includes explicit unit economics math
 - Mechanism section passes the "only we" test — not interchangeable with competitor claims

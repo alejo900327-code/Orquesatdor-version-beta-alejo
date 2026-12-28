@@ -92,6 +92,9 @@ salidas/utm-*.json
 # --- Skill externa taste-skill: archivos de trabajo locales ---
 .taste-skill/
 
+# --- Tienda: costos, proveedores, pedidos y márgenes reales (NUNCA subir; el repo es público) ---
+cerebros/tienda*/
+
 # --- Alejo Cloud ---
 node_modules/
 package-lock.json

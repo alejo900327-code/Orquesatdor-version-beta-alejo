@@ -26,7 +26,7 @@ pedir otro permiso para productos de `productos/`. Todo va a la cuenta personal
      sirve otra cosa sin avisar.)
 3. **Verifica:** `bash scripts/deploy.sh <slug> --dry-run` → debe compilar limpio.
 4. **Commit + push** a `main` del repo personal (`git add productos/<slug> && git commit && git push`).
-   El hook pre-push bloquea cualquier remoto que no sea de Alejoobregon27.
+   El hook pre-push bloquea cualquier remoto que no sea de Alejoobregon27 o alejo900327-code.
 5. **Deploy:** `bash scripts/deploy.sh <slug>` (o `npm run deploy -- <slug>`). Es el ÚNICO
    carril: el hook `guardia-cuentas` bloquea `wrangler deploy` suelto. El script fija la
    cuenta, exige HEAD == origin/main, anota la versión de rollback, despliega, hace smoke

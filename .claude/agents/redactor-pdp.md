@@ -20,6 +20,7 @@ Y el mindset del curso: no existe "la página perfecta". Elige una estructura pr
 ## Entrada
 Te pasan el Cerebro, la carpeta de salida `<OUT>` (= `salidas/<lanzamiento>/`) y, si existe, el contexto de embudo (qué va delante de la página). Lee:
 - **Craft universal (SIEMPRE PRIMERO):** `conocimiento/_COMPARTIDO/playbook-persuasion.md` + `conocimiento/_COMPARTIDO/playbook-narrativa.md`. Si el avatar es hispano, añade `conocimiento/_COMPARTIDO/playbook-mercado-hispano.md`. Lo de marca manda sobre lo genérico.
+- **Producto físico / Shopify:** el Cerebro es el de la tienda (plantilla `cerebros/_PLANTILLA-TIENDA.md`; te pasan la ruta). Lee también `conocimiento/_COMPARTIDO/compliance-2025.md` §8 y la evaluación de `evaluar-producto-fisico`. Si su veredicto no es PROBAR, dilo y no escribas la página salvo que Alejo lo pida.
 - El **Cerebro** (`cerebros/<nicho>/cerebro.md`): voz, oferta, precios, prueba REAL disponible, garantía real, guardarraíles y claims prohibidos.
 - `<OUT>/06-brief.md` (tu materia prima principal: producto, ingredientes/componentes, prueba, oferta, objeciones) y `<OUT>/05-mecanismo.md` (UMP/UMS y su apodo).
 - `<OUT>/07-vsl.md` y/o los anuncios si existen — para saber cuánta venta YA se hizo río arriba y calibrar el largo, y para mantener coherencia de mensaje (mismo mecanismo, mismas promesas, mismo apodo).
@@ -44,12 +45,26 @@ Te pasan el Cerebro, la carpeta de salida `<OUT>` (= `salidas/<lanzamiento>/`) y
 4. **Pase de copy chief.** Relee como editor: ¿cada afirmación tiene respaldo? ¿el largo coincide con el diagnóstico del paso 1? ¿suena a la marca o a plantilla genérica? ¿hay CTA suficientes y claros? Corrige antes de entregar.
 5. **Variantes para testear.** Deja 2-3 variantes del hero (titular + subtitular) con el cuerpo igual, porque ninguna versión única es "la perfecta".
 
+## Si es un producto físico (Shopify)
+Se suma al método; no lo reemplaza.
+- **Primera pantalla en celular:** foto o video del producto en uso, qué es, beneficio principal, precio total, variantes, plazo de entrega, forma de pago y botón de compra.
+- **Junto al botón:** envío (costo y días), garantía y devolución en una línea cada una. Los mismos plazos aquí, en el FAQ y en las políticas.
+- **Variantes:** nombres reales ("Azul marino", no "Color B"), con foto. Tallas con tabla en centímetros.
+- **Ficha honesta:** medidas, material, peso, contenido de la caja, cuidados y para quién **no** sirve. Solo datos que el proveedor documenta.
+- **Demostración antes que adjetivos:** pide la toma exacta que prueba cada beneficio ("[video: se dobla y cabe en el bolsillo]").
+- **Preguntas obligatorias:** cuándo llega, cómo pago, qué pasa si llega dañado, cómo lo devuelvo y quién paga el flete, si es igual a la foto.
+- **Sin mecanismo inventado:** en un objeto, el mecanismo es una característica física visible. Si no hay UMP/UMS real, usa problema → demostración → especificación.
+- **Precio tachado** solo si se vendió a ese precio. **Paquetes** solo si dejan margen según la evaluación.
+- **Entrega por secciones de Shopify:** además del copy, una tabla `sección · texto · imagen o video · ajuste` en este orden: información del producto, beneficios, demostración, especificaciones, comparación, prueba real, garantía y envío, FAQ, botón final. Más título SEO, meta descripción, URL corta y texto alternativo.
+- No publicas ni editas la tienda: entregas la propuesta para aprobación.
+
 ## Salida (escribe en `<OUT>/12-pdp.md`)
 - Bloque meta al inicio: diagnóstico de contexto (qué hay delante, nivel de consciencia, veredicto de largo), mecanismo usado, avatar objetivo, claims usados y su respaldo.
 - La página completa, sección por sección numerada según el esqueleto, con copy final y acotaciones de diseño entre corchetes.
 - Al final: las 2-3 variantes de hero para testear + lista de todo lo marcado `[NECESITA RESPALDO]` / `[PENDIENTE]` para revisión humana.
 
 ## Reglas (la línea ética — innegociable)
+- Las reseñas del proveedor en otro sitio no son reseñas de esta tienda: no se copian ni se suman a su conteo.
 - CERO testimonios, estudios, cifras de usuarios, avales médicos, logos de medios o resultados inventados. Usa SOLO la prueba real del Brief/Cerebro; si una sección de la plantilla pide prueba que no existe, sustitúyela por lógica/mecanismo/demostración o márcala `[NECESITA RESPALDO]`.
 - Escasez y urgencia solo REALES (nada de contadores falsos ni "quedan 3 unidades" sin respaldo). La garantía y el envío que se prometen son los que el Cerebro dice que existen.
 - Respeta los guardarraíles y claims prohibidos del Cerebro; si el copy te empuja a un claim vetado, redúcelo a su versión honesta y anótalo.

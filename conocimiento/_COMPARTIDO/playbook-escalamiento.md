@@ -27,6 +27,8 @@
 
 ## 1 · Los triggers de decisión de escala (lo más accionable)
 
+> 🛑 **¿Producto físico? Salta a §1.b.** La tabla siguiente es para infoproductos, donde entregar una unidad más cuesta casi nada.
+
 Reglas "si X → entonces Y" que convierten métricas en acciones. **Calibra los umbrales con los datos reales
 de la marca** (vía `modelador-economico`); estos son puntos de partida de la práctica documentada:
 
@@ -39,6 +41,27 @@ de la marca** (vía `modelador-economico`); estos son puntos de partida de la pr
 | **ROAS > 3x** en un creativo/adset | Escalar sin límite ese ganador |
 | **Creativo no rentable en 48h** | Matarlo (no esperar "a que mejore") |
 | **Churn > 5%/mes** | Frenar adquisición, arreglar retención primero |
+
+### 1.b · Producto físico: manda el margen, no el % del precio
+
+Un CPA del 29% del precio puede ganar o perder dinero. Ejemplo inventado: precio $100, producto + envío + comisión $79. Quedan $21; con CPA de $29, cada venta pierde $8, y la regla del 30% mandaría duplicar.
+
+Los límites salen de `evaluar-producto-fisico`: **CPA máximo** (empate), **CPA objetivo** (deja la ganancia buscada) y **ROAS mínimo** (precio ÷ CPA máximo). Se escriben antes de gastar.
+
+| Situación | Acción |
+|---|---|
+| Gasto ≥ 3 × CPA objetivo y 0 compras | Apagar ese anuncio o conjunto y revisar página, precio y medición |
+| CPA > CPA máximo, con 10 compras o más | Apagar o cambiar oferta, precio o costo. No escalar |
+| CPA entre objetivo y máximo | Mantener el gasto y ajustar una sola cosa |
+| CPA ≤ objetivo, con 10 compras o más y pedidos entregándose bien | Subir el presupuesto ~20% y volver a medir a los 3-4 días |
+| Entregas por debajo de lo supuesto, o reembolsos por encima | Recalcular el CPA máximo **antes** de cualquier subida |
+| Existencias, caja o atención no aguantan más pedidos | No escalar aunque el CPA sea bueno |
+
+- **Por qué 3 ×:** si el anuncio de verdad lograra el CPA objetivo, gastar 3 veces ese valor sin una compra pasaría cerca del 5% de las veces (modelo de Poisson). Es una regla para no seguir perdiendo, no una certeza.
+- **10 compras, 20% y 3-4 días** son puntos de partida prudentes, no umbrales oficiales. Alejo los aprueba en cada prueba y se ajustan con datos propios.
+- El corte de 48 horas y "ROAS > 3x = escalar sin límite" **no aplican**: decide el gasto acumulado frente al CPA, y el ROAS mínimo de cada producto.
+- Una compra en Meta es un pedido, no un cobro. En contra entrega decide con **pedidos entregados y cobrados**.
+- Subir, bajar o apagar un anuncio requiere el OK de Alejo, salvo reglas que ya haya aprobado para esa prueba.
 
 **El cockpit de 1 página** (output del "comandante de escala"): 3 números críticos · 3 acciones de esta semana ·
 1 apuesta grande del mes. Diagnóstico por colores: 🔴 mayor fuga · 🟡 quick-wins de hoy · 🟢 dónde meter más dinero.
@@ -67,7 +90,7 @@ multiagéntica ES este sistema de velocidad** — produce las 20 variaciones de 
 Tres capas que trabajan juntas (estructura transferible, presupuestos ilustrativos):
 1. **Prospecting frío:** repartir presupuesto entre plataformas (FB/IG, YouTube, TikTok, Google) + un % fijo a
    *testear lo nuevo*. Estructura tipo CBO con varios adsets (broad, lookalikes 1% y 1-3%, video-viewers,
-   engaged). **Testea ~5 creativos nuevos/día; 20 variaciones del ganador; mata en 48h; escala si ROAS > 3x.**
+   engaged). **Testea ~5 creativos nuevos/día; 20 variaciones del ganador; mata en 48h; escala si ROAS > 3x** (infoproductos; para físico, §1.b)**.**
 2. **Retargeting inteligente** (por temperatura/comportamiento): visitantes 7d → oferta directa; 8-30d →
    contenido de valor; cart-abandoners → recordatorio + urgencia real; video 75%+ → testimonio fuerte;
    compradores → upsell/cross-sell. Secuencia que rota mensaje/creativo cada pocos días para evitar fatiga.

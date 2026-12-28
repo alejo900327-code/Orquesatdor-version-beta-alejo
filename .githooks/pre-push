@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
-# Candado: este repo SOLO puede subir a la cuenta personal de GitHub (Alejoobregon27).
+# Candado: este repo SOLO puede subir a las cuentas personales de Alejo en GitHub.
 # Si el remoto apunta a cualquier otra cuenta u organización, el push se bloquea.
+# alejo900327-code se agregó el 2026-12-28 con aprobación de Alejo (es la cuenta donde vive hoy el repo).
 url="$2"
 case "$url" in
-  *github.com[:/]Alejoobregon27/*) exit 0 ;;
-  *) echo "❌ BLOQUEADO: Alejo Cloud solo sube a github.com/Alejoobregon27. Remoto: $url" >&2; exit 1 ;;
+  *github.com[:/]Alejoobregon27/*|*github.com[:/]alejo900327-code/*) exit 0 ;;
+  *) echo "❌ BLOQUEADO: Alejo Cloud solo sube a github.com/Alejoobregon27 o github.com/alejo900327-code. Remoto: $url" >&2; exit 1 ;;
 esac

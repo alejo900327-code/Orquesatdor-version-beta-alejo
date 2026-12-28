@@ -109,6 +109,8 @@ CPA break-even = AOV del front-end (entrada + bumps)
 Mientras el costo de adquirir un comprador ≤ el AOV de entrada, **la adquisición se paga sola** y todo el
 back-end (ascensión + recurrencia) es ganancia.
 
+> 🛑 **Producto físico:** esta ecuación no aplica, porque cada unidad cuesta. Ahí, CPA break-even = ingreso neto − producto − envío − comisiones − entregas fallidas − reembolsos. Calcúlalo con `evaluar-producto-fisico` y decide con `playbook-escalamiento.md` §1.b.
+
 **Las 4 palancas que suben cuánto puedes gastar en pauta (optimízalas en este orden):**
 1. **Tasa de finalización del quiz + opt-in** (cuántos del clic llegan a lead).
 2. **Tasa de compra de la oferta de entrada** (cuántos leads compran).

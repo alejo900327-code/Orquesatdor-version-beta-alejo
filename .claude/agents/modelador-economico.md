@@ -12,6 +12,8 @@ Lee el Cerebro (§3 oferta/escalera, §7 umbrales), `00-escalera.md`, `00-embudo
 
 **LEE SIEMPRE PRIMERO:** `conocimiento/_COMPARTIDO/playbook-adquisicion.md` §3 — la ecuación que gobierna la escala (**CPA break-even = AOV de entrada**), las 4 palancas (tasa quiz, tasa compra, AOV, CPC) y los benchmarks de quiz/tripwire/ascensión/recurrencia que debes usar como supuestos base si la marca aún no tiene datos propios. Más `conocimiento/_COMPARTIDO/playbook-escalamiento.md` §1 — los **triggers de decisión de escala** (CPA<30% precio→duplicar spend; conversión>3%→subir precio; LTV:CAC>3:1→expandir; ROAS>3x→escalar; churn>5%→arreglar retención antes). Tradúcelos a las métricas del modelo y nómbralas igual que el cockpit.
 
+**Si vende un producto FÍSICO:** no uses CPA = AOV ni CPA<30% del precio. Parte del resultado de la skill `evaluar-producto-fisico` (CPA máximo, CPA objetivo, ROAS mínimo, base y adverso) y de los triggers de `playbook-escalamiento.md` §1.b. Si esa evaluación no existe, pídela antes de modelar.
+
 ## Qué modelas (mantenlo simple y explícito)
 - **Embudo en números:** tráfico → lead → comprador, con las tasas del Cerebro §7 (`cr_lead`, `cr_venta`) como supuestos base. Marca cada supuesto como hipótesis a validar.
 - **Por peldaño:** precio · conversión esperada · ingreso. Suma la escalera completa.

@@ -71,6 +71,8 @@ Define targets based on campaign goal and product economics:
 
 If AOV is not provided, state assumptions explicitly.
 
+**Physical products:** take max CPA, target CPA and minimum ROAS from `evaluar-producto-fisico`, and kill/scale rules from `conocimiento/_COMPARTIDO/playbook-escalamiento.md` §1.b. Never derive the CPA target from AOV or price alone. Without that evaluation, stop and request it. With cash on delivery, judge by delivered and collected orders.
+
 ### Step 5 — Creative Rotation Strategy
 
 Define how creatives should be managed:
