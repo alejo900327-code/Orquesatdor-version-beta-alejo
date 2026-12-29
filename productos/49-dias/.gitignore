@@ -1,0 +1,15 @@
+# El repo es público y las apps se venden: solo se versiona la parte visible para todos.
+# Lo demás vive en los archivos del proyecto Venta Directa y se copia antes de publicar.
+/public/*
+!/public/index.html
+!/public/sitio.css
+!/public/sitio.js
+!/public/muestra.js
+!/public/config.js
+!/public/404.html
+!/public/robots.txt
+!/public/img/
+!/public/privacidad/
+!/public/terminos/
+!/public/gracias/
+!/public/para-casa/

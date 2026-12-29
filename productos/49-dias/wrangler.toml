@@ -1,0 +1,13 @@
+# Producto: 49-dias — Cloudflare PERSONAL. No cambiar account_id.
+name = "49-dias"
+compatibility_date = "2026-10-01"
+account_id = "ff989b53c26e6dbfa506425033548f68"
+workers_dev = true
+
+[assets]
+directory = "./public"
+not_found_handling = "404-page"
+
+[[routes]]
+pattern = "49dias.vendedecasa.com"
+custom_domain = true

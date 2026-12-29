@@ -19,7 +19,7 @@ export CLOUDFLARE_ACCOUNT_ID="$CUENTA_PERSONAL"
 
 # 2) Gate anti-deriva.
 REMOTE=$(git -C "$ROOT" remote get-url origin 2>/dev/null || true)
-[[ "$REMOTE" == *"github.com"*"$GITHUB_PERSONAL/"* ]] || { echo "⛔ El remoto no es tu GitHub personal: $REMOTE" >&2; exit 2; }
+[[ "$REMOTE" =~ $GITHUB_PERSONALES_RE ]] || { echo "⛔ El remoto no es tu GitHub personal: $REMOTE" >&2; exit 2; }
 SALTO=""
 if [ "$DRY" -eq 0 ]; then
   git -C "$ROOT" fetch -q origin main 2>/dev/null || echo "⚠️  Sin red para fetch; uso el último origin/main." >&2
