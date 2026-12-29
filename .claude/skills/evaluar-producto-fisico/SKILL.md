@@ -87,6 +87,6 @@ Guárdala fuera del repo (archivos del proyecto): trae costos y proveedores.
 - Con los primeros 20-30 pedidos cerrados, repite el cálculo con tasas reales.
 
 ## Sigue con
-`arquitecto-oferta` → `redactor-pdp` → `revision-antes-de-pautar`.
+`arquitecto-oferta` → `fotos-que-ensenan` → `redactor-pdp` → `crear-pagina-shopify` → `anuncios-que-venden` → `revision-antes-de-pautar`. La ruta completa está en `lanzar-producto`.
 
 > Fórmulas y lista de proveedor adaptadas de [dsers-agent-skills](https://github.com/dsers/dsers-agent-skills) (MIT-0, commit d3b8a8a), sin su promoción. El cálculo por entrega y contra entrega es propio.

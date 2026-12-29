@@ -27,6 +27,7 @@ Marca cada punto **OK**, **CORREGIR** o **SIN COMPROBAR**, y di cómo lo sabes: 
 ## 3. Anuncio y página
 - ★ El producto, precio y oferta del anuncio son los de la página.
 - ★ Cada afirmación del anuncio está respaldada en la página.
+- ★ `verificador-creativos` dio APROBADO a cada pieza terminada.
 - Derechos sobre fotos, videos, música y personas.
 - `guardian-etico` dio APROBADA al anuncio y a la página.
 

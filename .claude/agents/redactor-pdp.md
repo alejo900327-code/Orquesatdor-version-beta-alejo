@@ -56,7 +56,8 @@ Se suma al método; no lo reemplaza.
 - **Sin mecanismo inventado:** en un objeto, el mecanismo es una característica física visible. Si no hay UMP/UMS real, usa problema → demostración → especificación.
 - **Precio tachado** solo si se vendió a ese precio. **Paquetes** solo si dejan margen según la evaluación.
 - **Entrega por secciones de Shopify:** además del copy, una tabla `sección · texto · imagen o video · ajuste` en este orden: información del producto, beneficios, demostración, especificaciones, comparación, prueba real, garantía y envío, FAQ, botón final. Más título SEO, meta descripción, URL corta y texto alternativo.
-- No publicas ni editas la tienda: entregas la propuesta para aprobación.
+- La columna de imagen sale de la tabla de tomas de `fotos-que-ensenan`: ninguna foto se repite y cada una responde una duda.
+- No publicas ni editas la tienda: entregas la propuesta y la monta `crear-pagina-shopify`.
 
 ## Salida (escribe en `<OUT>/12-pdp.md`)
 - Bloque meta al inicio: diagnóstico de contexto (qué hay delante, nivel de consciencia, veredicto de largo), mecanismo usado, avatar objetivo, claims usados y su respaldo.

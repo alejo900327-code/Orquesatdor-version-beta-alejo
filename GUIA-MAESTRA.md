@@ -56,13 +56,26 @@ No se construye nada de cero. Solo 5 pasos, en orden:
 
 > Producir (SOP) y lanzar (OS) son dos capas: el SOP hace las páginas, el OS las distribuye sin dinero y valida con señal real. Ambas leen el MISMO cerebro — por eso replicar una marca = cambiar el cerebro.
 
-## Si vendes un producto FÍSICO (Shopify)
-1. Copia `cerebros/_PLANTILLA-TIENDA.md` **fuera del repo** (es público) y llénala.
-2. `evaluar-producto-fisico` → PROBAR, NEGOCIAR o DESCARTAR, con el costo máximo por compra.
-3. `arquitecto-oferta` → `redactor-pdp` → anuncios (`generador-angulos`, `fb-ad-copy`, `ugc-brief`).
-4. `guardian-etico` en modo producto físico.
-5. `revision-antes-de-pautar` → LISTO o NO LISTO, con compra de prueba.
-6. Escala con `playbook-escalamiento.md` §1.b y registra con `registrador-ganadores`.
+## Si vas a VENDER un producto (físico, digital o los dos)
+**Empieza por la skill `lanzar-producto`:** dice el carril, la etapa y qué sigue.
+
+| Etapa | Físico (Shopify) | Digital (Hotmart, micro app) |
+|---|---|---|
+| Encontrar | `buscador-productos` | `investigador-avatar`, `voice-of-customer` |
+| Decidir | `evaluar-producto-fisico` | `validar-producto-digital` |
+| Producto | muestra del proveedor | `creador-producto-digital` |
+| Oferta | `arquitecto-oferta` | `arquitecto-oferta`, `modelador-economico` |
+| Fotos | `fotos-que-ensenan` | `fotos-que-ensenan` |
+| Página | `redactor-pdp` → `crear-pagina-shopify` | `copywriter-landing` → `constructor-pagina` → `publicar` |
+| Cobro | pagos de Shopify | `crear-producto-hotmart` |
+| Anuncios | `anuncios-que-venden` → `verificador-creativos` | igual |
+| Antes de pautar | `revision-antes-de-pautar` | igual, sin envíos |
+| Durante la prueba | `analista-pruebas` y `pedidos-contra-entrega` | `analista-pruebas` |
+| Al cerrar | `registrador-ganadores` | igual |
+
+- Datos de la tienda: copia `cerebros/_PLANTILLA-TIENDA.md` **fuera del repo** (es público) y llénala.
+- Escalar un físico: `playbook-escalamiento.md` §1.b.
+- `guardian-etico` revisa página, anuncios y mensajes en los dos carriles.
 
 ## Estado actual y próximo paso
 - ✅ Sistema completo y probado (crianza).
